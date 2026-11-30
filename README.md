@@ -145,3 +145,7 @@ Potential extensions include role-based approval simulation, change-impact evalu
 This repository is an independently developed **synthetic-data simulation** intended to demonstrate engineering configuration and change-management concepts. Use a fresh, local SQLite database for the examples. No company configuration, drawing, BOM, or engineering release is read or changed.
 
 The sample commands create an illustrative workflow; they do **not** constitute a real engineering change approval or configuration release. This project does not assert verified professional deployment or integration with any employer system.
+
+## PLM practice lab
+
+[Configuration control exercise](labs/plm-practice.md) maps the existing tracker to a simulated baseline and change-control review, with negative test scenarios. This is an AI-assisted learning exercise, not evidence of live Windchill administration.
