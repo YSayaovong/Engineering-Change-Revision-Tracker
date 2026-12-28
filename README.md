@@ -149,3 +149,9 @@ The sample commands create an illustrative workflow; they do **not** constitute 
 ## PLM practice lab
 
 [Configuration control exercise](labs/plm-practice.md) maps the existing tracker to a simulated baseline and change-control review, with negative test scenarios. This is an AI-assisted learning exercise, not evidence of live Windchill administration.
+
+## Python practice projects
+
+Standalone learning extensions using generic formulas and fictional data. Each folder contains running instructions, exercises and automated tests.
+
+- [Revision reporting and CSV export](python_projects/revision_dashboard/README.md)
